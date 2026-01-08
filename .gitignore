@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# Data (training/testing)
+data/
+datasets/
+
+# OS files
+.DS_Store
+
+# Model outputs
+*.h5
+*.pt
+*.pth
+models/
+
